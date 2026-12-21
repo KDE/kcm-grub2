@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-11-23 18:13+0300\n"
+"PO-Revision-Date: 2026-12-20 13:35+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/convertDlg.cpp:58
 #, kde-format
@@ -107,7 +107,7 @@ msgstr "Hata kodu: <numid>%1</numid><nl/>Hata iletisi: <message>%2</message>"
 #, kde-format
 msgctxt "@title:window"
 msgid "Install/Recover Bootloader"
-msgstr "Önyükleyici Kur/Kurtar"
+msgstr "Ön Yükleyici Kur/Kurtar"
 
 #: src/installDlg.cpp:113
 #, kde-format
@@ -197,7 +197,7 @@ msgstr "GRUB çözünürlüğünü girin:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Please enter a Linux boot resolution:"
-msgstr "Linux önyükleme çözünürlüğü girin:"
+msgstr "Linux ön yükleme çözünürlüğü girin:"
 
 #: src/kcm_grub2.cpp:689
 #, kde-format
@@ -306,7 +306,7 @@ msgstr "Sarı"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Quiet Boot"
-msgstr "Sessiz Önyükle"
+msgstr "Sessiz Ön Yükle"
 
 #: src/kcm_grub2.cpp:896 src/kcm_grub2.cpp:905
 #, kde-format
@@ -374,7 +374,7 @@ msgstr "PC AT Klavye (Coreboot)"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "USB Keyboard (HID Boot Protocol)"
-msgstr "USB Klavye (HID Önyükleme Protokolü)"
+msgstr "USB Klavye (HID Ön Yükleme Protokolü)"
 
 #: src/kcm_grub2.cpp:936
 #, kde-format
@@ -416,7 +416,7 @@ msgstr "Belirtilmemiş"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Boot in Text Mode"
-msgstr "Metin kipinde önyükle"
+msgstr "Metin kipinde ön yükle"
 
 #: src/kcm_grub2.cpp:1169
 #, kde-format
@@ -796,8 +796,8 @@ msgid ""
 "Install the bootloader on the boot sector of the selected partition instead "
 "of the MBR(=Master Boot Sector). Not recommended."
 msgstr ""
-"Önyükleyiciyi MBR (=Master Boot Sector) yerine seçilen bölüntünün önyükleme "
-"dilimine kurun. Önerilmez."
+"Ön yükleyiciyi, MBR (=Master Boot Sector) yerine seçilen bölüntünün ön "
+"yükleme dilimine kurun. Önerilmez."
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_partition)
 #: ui/installDlg.ui:79
@@ -1146,7 +1146,7 @@ msgstr "Araçlar"
 #, kde-format
 msgctxt "@action:button"
 msgid "Install/Recover Bootloader"
-msgstr "Önyükleyici Kur/Kurtar"
+msgstr "Ön Yükleyici Kur/Kurtar"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/removeDlg.ui:17
