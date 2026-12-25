@@ -85,5 +85,4 @@ feature_summary(WHAT ALL INCLUDE_QUIET_PACKAGES FATAL_ON_MISSING_REQUIRED_PACKAG
 
 add_subdirectory(src)
 
-find_package(KF6I18n CONFIG REQUIRED)
 ki18n_install(po)
