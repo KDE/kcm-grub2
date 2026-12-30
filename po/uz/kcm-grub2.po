@@ -430,7 +430,7 @@ msgstr "Xizmat işga tuşişi kutilmoqda"
 #, kde-format
 msgctxt "transaction state, the transaction is waiting for another to complete"
 msgid "Waiting for other tasks"
-msgstr "Bošqa vazifalar kutilmoqda"
+msgstr "Boşqa vazifalar kutilmoqda"
 
 #: src/qPkBackend.cpp:42
 #, kde-format
